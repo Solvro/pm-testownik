@@ -23,6 +23,7 @@
 
 - [Requirements](./requirements.md) describe what users can do in Testownik.
 - [Architecture](./architecture.md) shows the parts of the system and how they communicate.
+- [README template](./docs/readme/template.md) is the starting point for the README of any new Testownik repository.
 
 ## <img src="./docs/readme/list-checks.svg" alt=""> Adding a task
 
