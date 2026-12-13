@@ -9,10 +9,7 @@ Template for Testownik repositories. Copy it to README.md in the repository root
 
 <p align="center">
   <a href="https://testownik.solvro.pl">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Solvro/pm-testownik/main/docs/readme/logo-full-dark.svg">
-      <img src="https://raw.githubusercontent.com/Solvro/pm-testownik/main/docs/readme/logo-full.svg" width="285" alt="Testownik">
-    </picture>
+    <img src="https://raw.githubusercontent.com/Solvro/pm-testownik/main/docs/readme/logo.svg" width="285" alt="Testownik">
   </a>
 </p>
 

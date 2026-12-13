@@ -2,10 +2,7 @@
 
 <p align="center">
   <a href="https://testownik.solvro.pl">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/logo-full-dark.svg">
-      <img src="./docs/readme/logo-full.svg" width="285" alt="Testownik">
-    </picture>
+    <img src="./docs/readme/logo.svg" width="285" alt="Testownik">
   </a>
 </p>
 
